@@ -32,6 +32,7 @@ public class LoginController extends HttpServlet {
 
         log.info("login post..............");
 
+
         String mid = request.getParameter("mid");
         String mpw = request.getParameter("mpw");
 
